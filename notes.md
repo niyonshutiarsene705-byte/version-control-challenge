@@ -11,3 +11,7 @@ GitHub is an online platform used to store Git repositories and collaborate with
 ### Clone Repository
 ```bash
 git clone <repository-url>
+## Benefits of Version Control
+- Tracks file changes
+- Makes collaboration easier
+- Helps restore previous versions
